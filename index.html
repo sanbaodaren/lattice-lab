@@ -116,7 +116,21 @@
 
   .meta.soft { color: var(--ink-faint); font-size: 13.5px; }
 
-  .meta .handle { font-family: var(--font-mono); letter-spacing: .02em; }
+  .meta .handle {
+    font-family: var(--font-mono);
+    letter-spacing: .02em;
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    transition: color .18s ease, border-color .18s ease;
+  }
+
+  .meta .handle:hover { color: var(--accent); border-color: var(--accent); }
+
+  .meta .handle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
 
   .enter {
     display: inline-flex;
@@ -167,7 +181,7 @@
     <h1>欢迎来到晶格实验室</h1>
 
     <p class="meta">本网页由西安铁一中27e3zjr独自用AI开发</p>
-    <p class="meta soft">B站账号：<span class="handle">MaryApocalypse</span></p>
+    <p class="meta soft">B站账号：<a class="handle" href="https://space.bilibili.com/1602254833" target="_blank" rel="noopener">MaryApocalypse</a></p>
     <p class="meta soft">本网站为公益性网站，不收取任何费用</p>
 
     <a class="enter" href="lattice.html">
